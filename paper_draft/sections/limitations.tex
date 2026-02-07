@@ -1,0 +1,25 @@
+\section{Limitations and Future Work}
+
+While our investigation of hybrid spectral operators (HSOs) provides novel insights into their spectral properties, several important limitations of the current work should be acknowledged:
+
+1. Reflexivity Assumption: Our main theorem requires the underlying Banach space $X$ to be reflexive. This excludes important non-reflexive spaces such as $L^1$ and $L^*\infty$, where the behavior of HSOs remains unexplored.
+
+2. Finite-dimensional Restrictions: The convergence results in Lemma 3.2 are currently limited to operators $T$ with finite-dimensional range, i.e., $\dim(\text{Range}(T)) < \infty$. Extension to infinite-dimensional ranges presents significant technical challenges.
+
+3. Computational Complexity: While we prove the existence of spectral decompositions for HSOs, our constructive proof does not yield an efficient algorithm for computing these decompositions. The current approach requires $O(n^3)$ operations for $n$-dimensional approximations.
+
+4. Regularity Conditions: The continuity assumptions on the operator $T$ (specifically, that $\|T\| \leq M$ for some $M > 0$) may be stronger than necessary. There likely exist weaker conditions under which our main results still hold.
+
+5. Uniqueness: While we establish existence of hybrid spectral decompositions, uniqueness is only proved under additional restrictive assumptions on the operator norm: $\|T\| \leq 1$.
+
+Future work should address these limitations by:
+
+\begin{itemize}
+\item Extending results to non-reflexive Banach spaces
+\item Developing efficient numerical methods for computing HSO spectral decompositions
+\item Investigating necessary and sufficient conditions for uniqueness
+\item Exploring applications to partial differential equations where hybrid spectral properties naturally arise
+\item Establishing connections with existing spectral theories for specific operator classes
+\end{itemize}
+
+Additionally, the relationship between HSOs and quantum observables suggests potential applications in quantum mechanics that warrant further investigation.
